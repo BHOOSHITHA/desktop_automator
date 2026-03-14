@@ -1,0 +1,43 @@
+2026-03-14 07:46:30 [INFO] DesktopAgent.LLMParser: Parsing command: 'Open the calculator application'
+2026-03-14 07:46:33 [DEBUG] DesktopAgent.LLMParser: Parsed Payload: {'intent': 'os_action', 'entities': {'browser': None, 'target_url': None, 'action': 'open_app', 'value': None, 'target_path': None, 'app_name': 'Calculator', 'x_coord': None, 'y_coord': None}, 'explanation': "The user wants to open a local application, which is an OS action. The application specified is 'Calculator'."}
+2026-03-14 07:46:33 [INFO] DesktopAgent.LLMParser: Parsing command: 'Create a folder named test in documents'
+2026-03-14 07:46:35 [DEBUG] DesktopAgent.LLMParser: Parsed Payload: {'intent': 'os_action', 'entities': {'browser': None, 'target_url': None, 'action': 'create_folder', 'value': None, 'target_path': 'documents/test', 'app_name': None, 'x_coord': None, 'y_coord': None}, 'explanation': "The user wants to create a folder named 'test' in the 'documents' directory, which is an OS file system operation."}
+2026-03-14 07:46:36 [INFO] DesktopAgent.LLMParser: Parsing command: 'Search for weather in Paris'
+2026-03-14 07:46:38 [DEBUG] DesktopAgent.LLMParser: Parsed Payload: {'intent': 'web_action', 'entities': {'browser': None, 'target_url': None, 'action': 'search', 'value': 'weather in Paris', 'target_path': None, 'app_name': None, 'x_coord': None, 'y_coord': None}, 'explanation': 'The user wants to search for a specific query, which is a web action.'}
+2026-03-14 07:47:34 [INFO] DesktopAgent.Orchestrator: Initializing Agent Orchestrator...
+2026-03-14 07:47:35 [INFO] DesktopAgent.MainApp: Starting in TEXT mode. Type 'exit' or 'quit' to close.
+2026-03-14 07:47:48 [INFO] DesktopAgent.Orchestrator: --- Starting Command Flow ---
+2026-03-14 07:47:48 [INFO] DesktopAgent.LLMParser: Parsing command: 'Search for weather in Paris'
+2026-03-14 07:47:50 [DEBUG] DesktopAgent.LLMParser: Parsed Payload: {'intent': 'web_action', 'entities': {'browser': None, 'target_url': None, 'action': 'search', 'value': 'weather in Paris', 'target_path': None, 'app_name': None, 'x_coord': None, 'y_coord': None}, 'explanation': "The user wants to search for a query, which is a web action. The search query is 'weather in Paris'."}
+2026-03-14 07:47:50 [INFO] DesktopAgent.ExecutionRouter: Routing intent: web_action
+2026-03-14 07:47:50 [DEBUG] DesktopAgent.ExecutionRouter: Entities: {'browser': None, 'target_url': None, 'action': 'search', 'value': 'weather in Paris', 'target_path': None, 'app_name': None, 'x_coord': None, 'y_coord': None}
+2026-03-14 07:47:50 [INFO] DesktopAgent.ExecutionRouter: LLM Explanation: The user wants to search for a query, which is a web action. The search query is 'weather in Paris'.
+2026-03-14 07:47:50 [INFO] DesktopAgent.WebRouter: Executing Web action: search on None
+2026-03-14 07:47:56 [INFO] DesktopAgent.WebRouter: Searched for: weather in Paris
+2026-03-14 07:48:02 [INFO] DesktopAgent.Orchestrator: --- Command Flow Completed Successfully ---
+2026-03-14 07:48:11 [INFO] DesktopAgent.Orchestrator: --- Starting Command Flow ---
+2026-03-14 07:48:11 [INFO] DesktopAgent.LLMParser: Parsing command: 'Search for weather in Paris'
+2026-03-14 07:48:13 [DEBUG] DesktopAgent.LLMParser: Parsed Payload: {'intent': 'web_action', 'entities': {'browser': None, 'target_url': None, 'action': 'search', 'value': 'weather in Paris', 'target_path': None, 'app_name': None, 'x_coord': None, 'y_coord': None}, 'explanation': "The user wants to search for a query, which is a web action. The search query is 'weather in Paris'."}
+2026-03-14 07:48:13 [INFO] DesktopAgent.ExecutionRouter: Routing intent: web_action
+2026-03-14 07:48:13 [DEBUG] DesktopAgent.ExecutionRouter: Entities: {'browser': None, 'target_url': None, 'action': 'search', 'value': 'weather in Paris', 'target_path': None, 'app_name': None, 'x_coord': None, 'y_coord': None}
+2026-03-14 07:48:13 [INFO] DesktopAgent.ExecutionRouter: LLM Explanation: The user wants to search for a query, which is a web action. The search query is 'weather in Paris'.
+2026-03-14 07:48:13 [INFO] DesktopAgent.WebRouter: Executing Web action: search on None
+2026-03-14 07:48:16 [INFO] DesktopAgent.WebRouter: Searched for: weather in Paris
+2026-03-14 07:48:21 [INFO] DesktopAgent.Orchestrator: --- Command Flow Completed Successfully ---
+2026-03-14 07:48:26 [INFO] DesktopAgent.Orchestrator: --- Starting Command Flow ---
+2026-03-14 07:48:26 [INFO] DesktopAgent.LLMParser: Parsing command: 'Search for weather in Paris'
+2026-03-14 07:48:28 [DEBUG] DesktopAgent.LLMParser: Parsed Payload: {'intent': 'web_action', 'entities': {'browser': None, 'target_url': None, 'action': 'search', 'value': 'weather in Paris', 'target_path': None, 'app_name': None, 'x_coord': None, 'y_coord': None}, 'explanation': "The user wants to search for a query, which is a web action. The search query is 'weather in Paris'."}
+2026-03-14 07:48:28 [INFO] DesktopAgent.ExecutionRouter: Routing intent: web_action
+2026-03-14 07:48:28 [DEBUG] DesktopAgent.ExecutionRouter: Entities: {'browser': None, 'target_url': None, 'action': 'search', 'value': 'weather in Paris', 'target_path': None, 'app_name': None, 'x_coord': None, 'y_coord': None}
+2026-03-14 07:48:28 [INFO] DesktopAgent.ExecutionRouter: LLM Explanation: The user wants to search for a query, which is a web action. The search query is 'weather in Paris'.
+2026-03-14 07:48:28 [INFO] DesktopAgent.WebRouter: Executing Web action: search on None
+2026-03-14 07:48:30 [INFO] DesktopAgent.WebRouter: Searched for: weather in Paris
+2026-03-14 07:48:35 [INFO] DesktopAgent.Orchestrator: --- Command Flow Completed Successfully ---
+2026-03-14 07:51:45 [INFO] DesktopAgent.WebRouter: Executing Web action: search on None
+2026-03-14 07:51:48 [INFO] DesktopAgent.WebRouter: Searched for: weather in paris
+2026-03-14 07:53:12 [INFO] DesktopAgent.LLMParser: Parsing command: 'Open the calculator application'
+2026-03-14 07:53:14 [DEBUG] DesktopAgent.LLMParser: Parsed Payload: {'intent': 'os_action', 'entities': {'browser': None, 'target_url': None, 'action': 'open_app', 'value': None, 'target_path': None, 'app_name': 'calculator', 'x_coord': None, 'y_coord': None}, 'explanation': 'The user wants to open a local application, which is an OS action.'}
+2026-03-14 07:53:15 [INFO] DesktopAgent.LLMParser: Parsing command: 'Create a folder named test in documents'
+2026-03-14 07:53:16 [DEBUG] DesktopAgent.LLMParser: Parsed Payload: {'intent': 'os_action', 'entities': {'browser': None, 'target_url': None, 'action': 'create_folder', 'value': None, 'target_path': 'documents/test', 'app_name': None, 'x_coord': None, 'y_coord': None}, 'explanation': "The user wants to create a folder named 'test' in the 'documents' directory, which is an OS file system operation."}
+2026-03-14 07:53:17 [INFO] DesktopAgent.LLMParser: Parsing command: 'Search for weather in Paris'
+2026-03-14 07:53:19 [DEBUG] DesktopAgent.LLMParser: Parsed Payload: {'intent': 'web_action', 'entities': {'browser': None, 'target_url': None, 'action': 'search', 'value': 'weather in Paris', 'target_path': None, 'app_name': None, 'x_coord': None, 'y_coord': None}, 'explanation': "The user wants to search for a query, which is a web action. The search query is 'weather in Paris'."}

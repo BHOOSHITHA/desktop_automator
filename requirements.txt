@@ -1,0 +1,8 @@
+SpeechRecognition
+pyaudio
+google-genai
+pyautogui
+pywinauto
+playwright
+pydantic
+python-dotenv
